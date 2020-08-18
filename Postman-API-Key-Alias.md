@@ -1,5 +1,3 @@
-# Postman-API-Key Alias
-
 The Postman-API-Key Alias allows the user to save frequently used API Keys with an alias. When used with the help of an environment variable, it acts as a session to ensure continual access to Postman-Cloud resources via its ID/UID.
 
 ## Table of contents
