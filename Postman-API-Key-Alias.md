@@ -46,7 +46,7 @@ The following steps should be performed to create and use this virtual session.
         ``` console
         $ set POSTMAN_API_KEY_ALIAS=$alias
         ```
-2. Reference the Postman resources in the run command using their ID/UID/URL.
+2. Use Postman-Cloud resources in the run command with the help of their ID/UID/URL.
 
 **Note**: One can check the current value of `POSTMAN_API_KEY_ALIAS` as shown below.
 1. In *nix-based systems
